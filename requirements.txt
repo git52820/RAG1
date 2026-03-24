@@ -1,0 +1,4 @@
+openai>=2.29.0
+langchain>=1.2.13
+chromadb>=1.5.5
+tiktoken>=0.12.0
